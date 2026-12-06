@@ -49,6 +49,10 @@ Lista as bibliotecas do servidor: FastAPI e Uvicorn para HTTP, HTTPX para fontes
 
 ## Frontend
 
+### `frontend/src/About.jsx`
+
+Componente da aba “Sobre o projeto”. Apresenta o objetivo, roteiro de uso, fontes oficiais, fluxo dos dados, decisões e limitações. Seus links levam à documentação externa, exemplos JSON, estudo de caso e Swagger local. Não depende da disponibilidade dos relatórios para renderizar o conteúdo.
+
 ### `frontend/src/main.jsx`
 
 Contém a interface React inteira e monta `App` em `#root`.

@@ -3,6 +3,8 @@ Dashboard React + Python/FastAPI + PostgreSQL para despesas públicas municipais
 
 Documentação: [API HTTP](docs/api/README.md) · [guia do código](docs/CODIGO.md).
 
+Para conhecer o projeto como portfólio, leia o [estudo de caso](docs/PORTFOLIO.md): problema, arquitetura, decisões, APIs, roteiro de demonstração e limitações. Na aplicação, a aba **Sobre o projeto** apresenta esse contexto e oferece links diretos para as fontes.
+
 ## O que o painel mostra
 
 - Filtros por município, exercício (2022–2026) e etapa da despesa: empenhada, liquidada ou paga.
